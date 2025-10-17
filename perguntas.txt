@@ -1,0 +1,32 @@
+[
+    {
+        "tema": "Geral",
+        "texto": "Qual o menor e o maior país do mundo, respectivamente?",
+        "opcoes": ["Vaticano e Rússia", "Nauru e China", "Mônaco e Canadá", "Malta e Estados Unidos"],
+        "correta": 0
+    },
+    {
+        "tema": "Geral",
+        "texto": "Qual o livro mais vendido no mundo depois da Bíblia?",
+        "opcoes": ["O Senhor dos Anéis", "O Pequeno Príncipe", "Dom Quixote", "Um Conto de Duas Cidades"],
+        "correta": 2
+    },
+    {
+        "tema": "História",
+        "texto": "Em que ano o homem pisou na Lua pela primeira vez?",
+        "opcoes": ["1965", "1969", "1971", "1973"],
+        "correta": 1
+    },
+    {
+        "tema": "Arte",
+        "texto": "Quem pintou a obra 'Guernica'?",
+        "opcoes": ["Salvador Dalí", "Vincent van Gogh", "Pablo Picasso", "Claude Monet"],
+        "correta": 2
+    },
+    {
+        "tema": "Ciência",
+        "texto": "Qual destes planetas do sistema solar é um gigante gasoso?",
+        "opcoes": ["Mercúrio", "Vênus", "Marte", "Júpiter"],
+        "correta": 3
+    }
+]

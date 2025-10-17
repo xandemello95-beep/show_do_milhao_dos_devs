@@ -1,0 +1,22 @@
+[
+    {
+        "texto": "Qual é o maior planeta do sistema solar?",
+        "opcoes": ["Mercúrio", "Terra", "Júpiter", "Marte"],
+        "correta": 2
+    },
+    {
+        "texto": "Quem pintou a Mona Lisa?",
+        "opcoes": ["Van Gogh", "Leonardo da Vinci", "Michelangelo", "Picasso"],
+        "correta": 1
+    },
+    {
+        "texto": "Qual é o rio mais longo do mundo?",
+        "opcoes": ["Nilo", "Amazonas", "Yangtzé", "Mississippi"],
+        "correta": 1
+    },
+    {
+        "texto": "Quantos lados tem um hexágono?",
+        "opcoes": ["4", "5", "6", "8"],
+        "correta": 2
+    }
+]
